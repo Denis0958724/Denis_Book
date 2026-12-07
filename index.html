@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Книгарня "Сторінка"</title>
+    <link rel="stylesheet" href="Den2.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-row">
+        <span class="logo">книгарня</span>
+        <nav class="menu">
+            <a href="#month">Головна</a>
+            <a href="#books">Полиця</a>
+            <a href="#club">Клуб</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </div>
+</header>
+
+<div class="container content">
+    <section class="top">
+        <p class="subtitle">Денис</p>
+        <h1>Книгарня-клуб "Сторінка"</h1>
+        <p class="description">Невелика добірка книжок та обговоренння раз на тиждень</p>
+        <p class="buttons">
+            <button type="button" class="btn">Дивитись полицю</button>
+            <button type="button" class="btn btn-light">Розклад клубу</button>
+        </p>
+    </section>
+
+    <section class="month" id="month">
+        <div class="book-cover">
+            <span class="label">Вибір грудня</span>
+            <img src="https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg" alt="Гаррі Поттер і філосовський камінь">
+        </div>
+        <div>
+            <p class="author">Джоан Роулінг</p>
+            <h2>Гаррі Поттер і філосовський камінь</h2>
+            <p>Перша книга про хлопчика який потрапляє до школи магії Гогвортс</p>
+            <p class="book-info">Тверда палітурка 320 сторінок</p>
+            <button type="button" class="btn">Дивитись на полиці</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="title-row">
+            <h2>Добірки за жанрами</h2>
+        </div>
+        <div class="genres">
+            <div class="genre"><b>Фентезі</b>Історії про магію та інші світи</div>
+            <div class="genre"><b>Класичні казки</b>Казки для зимового читання</div>
+            <div class="genre"><b>Пригоди та кіно</b>Книжки за відомими фільмами</div>
+            <div class="genre"><b>Фантастика</b>Космічні пригоди та фантастика</div>
+        </div>
+    </section>
+
+    <section class="section" id="books">
+        <div class="title-row">
+            <h2>На полицях зараз</h2>
+            <span class="hint">4 книги</span>
+        </div>
+        <div class="books">
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/isbn/9780486291536-L.jpg" alt="Лускунчик">
+                <h3>Лускунчик</h3>
+                <p class="author">Е Т А Гофман 128 стор</p>
+                <p class="price">240 грн</p>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg" alt="Гаррі Поттер">
+                <h3>Гаррі Поттер</h3>
+                <p class="author">Джоан Роулінг 320 стор</p>
+                <p class="price">380 грн</p>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/isbn/9780736424394-L.jpg" alt="Рататуй">
+                <h3>Рататуй</h3>
+                <p class="author">Кітті Річардс 144 стор</p>
+                <p class="price">270 грн</p>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/isbn/0345400771-L.jpg" alt="Зоряні війни">
+                <h3>Зоряні війни</h3>
+                <p class="author">Джордж Лукас 256 стор</p>
+                <p class="price">350 грн</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="club">
+        <div class="title-row">
+            <h2>Розклад зустрічей клубу</h2>
+            <span class="hint">Вхід вільний але місця за столом обмежені</span>
+        </div>
+
+        <ul class="meetings">
+            <li class="meeting">
+                <span class="date">14 грудня 18:30</span>
+                <span class="topic">Обговорення Гаррі Поттера зала 1</span>
+                <span class="seats" id="s1">Вільно місць: 4</span>
+            </li>
+            <li class="meeting">
+                <span class="date">19 грудня 19:00</span>
+                <span class="topic">Читання казки Лускунчик зала 1</span>
+                <span class="seats" id="s2">Вільно місць: 6</span>
+            </li>
+            <li class="meeting">
+                <span class="date">22 грудня 17:00</span>
+                <span class="topic">Вечір Зоряних війн читальня</span>
+                <span class="seats" id="s3">Вільно місць: 2</span>
+            </li>
+        </ul>
+
+        <div class="club-row">
+            <div class="box">
+                <h3>Як проходять зустрічі</h3>
+                <ol class="rules">
+                    <li>Дочитайте книгу до зустрічі щоб не ловити спойлери</li>
+                    <li>Не перебиваємо одне одного слово має кожен</li>
+                    <li>Телефони переводимо в беззвучний режим</li>
+                    <li>Чай і печиво вже на столі</li>
+                </ol>
+            </div>
+
+            <div class="box">
+                <h3>Запис на зустріч</h3>
+                <p class="form-row">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" placeholder="Наприклад Денис">
+                </p>
+                <p class="form-row">
+                    <label for="mail">Пошта</label>
+                    <input type="text" id="mail" placeholder="denys@example.com">
+                </p>
+                <p class="form-row">
+                    <label for="meeting">Оберіть зустріч</label>
+                    <select id="meeting">
+                        <option value="1">14 грудня Гаррі Поттер</option>
+                        <option value="2">19 грудня Лускунчик</option>
+                        <option value="3">22 грудня Зоряні війни</option>
+                    </select>
+                </p>
+                <button type="button" class="btn" id="bookBtn">Забронювати місце</button>
+                <p class="message" id="message"></p>
+                <p class="note">Форма демонстраційна</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contacts">
+        <div class="title-row">
+            <h2>Як нас знайти</h2>
+        </div>
+
+        <div class="contacts">
+            <p><b>Адреса</b><br>Денис</p>
+            <p><b>Телефон</b><br>Денис</p>
+            <p><b>Пошта</b><br>Денис</p>
+            <p><b>Графік</b><br>Денис</p>
+        </div>
+    </section>
+</div>
+
+<footer class="footer">
+    <div class="container footer-row">
+        <p>Книгарня-клуб "Сторінка" 2026</p>
+        <p>Денис</p>
+    </div>
+</footer>
+
+<script src="Den2.js"></script>
+</body>
+</html>
